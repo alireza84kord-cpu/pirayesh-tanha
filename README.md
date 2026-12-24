@@ -5,7 +5,7 @@
 ## معماری
 - Frontend: React + TypeScript + Vite، قابل نصب به‌صورت PWA
 - Backend: پروژه مستقل Supabase/Postgres + Auth + RLS
-- Deploy: GitHub Actions / GitHub Pages برای رابط کاربری؛ Supabase برای API و دیتابیس
+- Deploy: Render Static Site برای رابط کاربری؛ Supabase مستقل برای API و دیتابیس
 
 ## بخش‌های محصول
 - وب‌سایت مشتری، ورود موبایلی OTP، درخواست نوبت، سوابق مشتری
